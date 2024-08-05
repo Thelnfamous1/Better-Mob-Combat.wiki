@@ -9,6 +9,7 @@ JSON Format:
             * An entry made of a mapping of an Entity ID to a target relation.
                 * An Entity ID.
                 * A target relation. Valid values are `FRIENDLY`, `NEUTRAL`, `HOSTILE`. Case is flexible.
+                    * Note: Currently, `FRIENDLY` does not do anything different than `NEUTRAL`, as mobs will damage their AI attack target regardless of any specified mob relation. In the future, this may change, so for now it is recommended to use `NEUTRAL` if you want any indirectly hit targets to not be damaged by the mob.
 
 **Example:**
 
